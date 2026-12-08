@@ -1,19 +1,23 @@
 # Arisa32
 
-> [!IMPORTANT]
-> ### 🤖 Full LLM Generated / 100% Dibuat oleh AI (LLM)
-> Seluruh kode sumber, arsitektur sistem, reverse-engineering opcode MES adv32, dekoder aset, antarmuka Android/JNI, serta dokumentasi pada repositori ini **dibuat secara penuh oleh Large Language Model (LLM)**.
->
-> ### 🎮 Kompatibilitas Game / Game Compatibility: D.C.4 Only
-> Untuk saat ini runtime engine **hanya mendukung dan diuji khusus untuk D.C.4 (Da Capo 4)**. Judul visual novel lain yang menggunakan engine CIRCUS adv32 (seperti D.C.3, Dal Segno, dsb.) **belum didukung**.
->
-> ### 📦 Nama Proyek / Repository: Arisa32
-> Nama proyek dan repositori ini adalah **Arisa32** (pengganti penamaan internal sebelumnya `dc4engine`). Target paket Android menggunakan identifier `org.dc4engine` demi menjaga kompatibilitas save data dan path aplikasi.
+> [!WARNING]
+> Development in this repository has stopped. Active development continues in the [SakuraSymphonyReTranslation/arisa32](https://github.com/SakuraSymphonyReTranslation/arisa32) fork.
 
 A portable C++17 reimplementation of the CIRCUS adv32 visual novel engine runtime specifically for **D.C.4 (Da Capo 4)** on Windows (SDL2) and Android (NativeActivity + JNI). It reads the original game's installed MES scripts, CRX/CRM artwork, and XPCM audio directly in place.
 
 > [!NOTE]
 > **Game assets are not included.** A legitimate copy of D.C.4 (Da Capo 4) is required. Game files (`AdvData`) are read in place and are never modified by the engine.
+
+## Project Notes
+
+### LLM-Generated Codebase
+Large Language Models (LLMs) generated all source code, system architecture, adv32 MES opcode reverse engineering, asset decoders, the Android/JNI interface, and documentation in this repository.
+
+### D.C.4 Only Compatibility
+This repository's runtime supports and was tested only for D.C.4 (Da Capo 4). It does not support other visual novels built on the CIRCUS adv32 engine (such as D.C.3 and Dal Segno).
+
+### Repository and Package Naming
+This project and repository use the name Arisa32, replacing the earlier internal name `dc4engine`. The Android build keeps the `org.dc4engine` package identifier to preserve save-data and application path compatibility.
 
 ---
 
@@ -151,7 +155,7 @@ ctest --test-dir build/desktop --output-on-failure
 - **D.C.4 Specific**: Tested against D.C.4's original assets and scripts. Compatibility with other CIRCUS adv32 games is not implemented.
 - **Opcode Coverage**: Core gameplay, dialogue flow, branching choices, voice playback, background transitions, CG displays, BGM, and system menus are functional. Roughly 39% of less common opcodes fall through to default stub behavior (see `docs/RE-HANDOFF.md` §12).
 - **Save Compatibility**: Saves cannot be imported from or exported to the original D.C.4 Windows binary.
-- **Work in Progress**: Not an official product of CIRCUS. This is an independent, clean-room reverse-engineering project created entirely with LLMs for preservation and research purposes.
+- **Discontinued**: Development in this repository has stopped, and active work continues in [SakuraSymphonyReTranslation/arisa32](https://github.com/SakuraSymphonyReTranslation/arisa32). This is not an official product of CIRCUS; it is an independent, clean-room reverse-engineering project created entirely with LLMs for preservation and research purposes.
 
 ---
 
